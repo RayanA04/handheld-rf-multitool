@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20230121)
+	(generator "eeschema")
+	(uuid "2eed760f-53f8-42cb-ba2a-29cb9468eb4d")
+	(paper "A4")
+	(title_block
+		(title "Handheld RF Multitool")
+		(date "2026-12-19")
+		(rev "1.0")
+		(company "Rayan")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
