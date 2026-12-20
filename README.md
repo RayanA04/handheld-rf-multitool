@@ -6,7 +6,7 @@ Designed in **KiCad 10**.
 
 | | |
 |---|---|
-| **Status** | In design. Scope and block diagram stage. No schematic yet. |
+| **Status** | In design. Block diagram done ([docs/block-diagram.md](docs/block-diagram.md)). No schematic yet. |
 | **Schematic** | (not yet) `docs/schematic.pdf` |
 | **Fab files** | (not yet) [fab/](fab/) |
 | **Enclosure** | (not yet) [enclosure/](enclosure/) |
